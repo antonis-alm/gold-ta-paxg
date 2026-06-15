@@ -1,0 +1,41 @@
+{
+    "chain": "ethereum",
+    "protocol": "uniswap_v3",
+    "pool_address": "0xb431c70f800100d87554ac1142c4a94c5fe4c0c4",
+    "fee_tier_bps": 3000,
+    "base_token": "PAXG",
+    "quote_token": "USDC",
+    "data_granularity": "4h",
+    "rsi_period": 14,
+    "buy_arm_below": 35,
+    "buy_cross_above": 35,
+    "sell_arm_above": 65,
+    "sell_cross_below": 65,
+    "buy_quote_fraction": "0.95",
+    "idle_quote_fraction": "0.05",
+    "min_profit_multiple": "1.008",
+    "max_slippage_bps": 50,
+    "max_price_impact_pct": "0.005",
+    "min_trade_usdc": "10",
+    "min_paxg_balance": "0.001",
+    "force_action": "",
+    "token_funding": [
+        {
+            "symbol": "PAXG",
+            "address": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+            "amount": "25",
+            "amount_type": "usd"
+        },
+        {
+            "symbol": "USDC",
+            "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "amount": "25",
+            "amount_type": "usd"
+        }
+    ],
+    "anvil_funding": {
+        "ETH": 10,
+        "USDC": 20000,
+        "PAXG": 10
+    }
+}
