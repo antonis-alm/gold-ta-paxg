@@ -7,8 +7,14 @@ from unittest.mock import patch
 
 class _StreamlitStub(types.ModuleType):
     def __getattr__(self, _name):
-        def _fn(*_args, **_kwargs):
-            return None
+        def _fn(*args, **kwargs):
+            if args and callable(args[0]) and len(args) == 1 and not kwargs:
+                return args[0]
+
+            def _decorator(func):
+                return func
+
+            return _decorator
 
         return _fn
 
